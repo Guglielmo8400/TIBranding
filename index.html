@@ -6,36 +6,36 @@
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js"></script>
 </head>
-<body onload="mainpage()">
+<body onload="changePage('main')">
     <div class="sidebar">
     <ul class="menu">
-      <li><a href="#" onclick="mainpage()">Home</a></li>
+      <li><a href="#" onclick="changePage('main')">Home</a></li>
       <li>
         <a href="#">2e graad BO/OL</a>
         <ul class="submenu">
-          <li><a href="#" onclick="derdeBOOL()">3e jaar</a></li>
-          <li><a href="#" onclick="vierdeBOOL()">4e jaar</a></li>
+          <li><a href="#" onclick="changePage('3BOOL')">3e jaar</a></li>
+          <li><a href="#" onclick="changePage('4BOOL')">4e jaar</a></li>
         </ul>
       </li>
       <li>
         <a href="#">3e graad BO</a>
         <ul class="submenu">
-          <li><a href="#" onclick="vijfzesBO()">5BO</a></li>
-          <li><a href="#" onclick="vijfzesBO()">6BO</a></li>
+          <li><a href="#" onclick="changePage('56BO')">5BO</a></li>
+          <li><a href="#" onclick="changePage('56BO')">6BO</a></li>
         </ul>
       </li>
       <li>
         <a href="#">3e graad OS</a>
         <ul class="submenu">
-          <li><a href="#" onclick="vijfOS()">5OS</a></li>
-          <li><a href="#" onclick="zesOS()">6OS</a></li>
+          <li><a href="#" onclick="changePage('5OS')">5OS</a></li>
+          <li><a href="#" onclick="changePage('6OS')">6OS</a></li>
         </ul>
       </li>
       <li>
-        <a href="#" onclick="uitbreiding()">Uitbreidingen</a>
+        <a href="#" onclick="changePage('UITB')">Uitbreidingen</a>
       </li>
       <li>
-        <a href="#">Evaluatie</a>
+        <a href="#" onclick="changePage('eval')">Evaluatie</a>
       </li>
     </ul>
   </div>
@@ -49,6 +49,7 @@
     </p>
   </div>
 
+  <!-- 3BO/OL compleet-->
   <div class="content" id="3BOOL">
     <h1>Les overzicht 3BO/OL</h1>
     <p>Hieronder een overzicht van de lessen die moeten gegeven worden aan de derdejaars BO en OL.<br/>
@@ -127,8 +128,7 @@
     </ul>
 
   </div>
-  
-
+  <!-- 4BO/OL compleet-->
   <div class="content" id="4BOOL">
     <h1>Les overzicht 4BO/OL</h1>
     <p>Hieronder een overzicht van de lessen die moeten gegeven worden aan de vierdejaars BO en OL.<br/>
@@ -177,6 +177,7 @@
       <li><a href="https://informaticalessen.be/spreadsheet-rekenblad/voorwaardelijke-opmaak/" target="_blank">Voorwaardelijke opmaak</a></li>
       <li><a href="https://informaticalessen.be/spreadsheet-rekenblad/herhalingsopdracht-2-rekenblad/" target="_blank">Herhaling 2</a></li>
     </ul>
+
     <h4>Andere vaardigheden</h4>
     <ul>
       <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/136887/ssID/4277" target="_blank">Videobewerking in Capcut</a> (LPD BV2_04.02)</li>
@@ -192,24 +193,6 @@
       <li><a href="https://informaticalessen.be/presentatie/groepsopdracht-prezi/" target="_blank">Opdracht Prezi</a> (er staat groepsopdracht, maar individueel kan ook)</li>
       <li><a href="https://informaticalessen.be/presentatie/wat-is-sway/" target="_blank">Werken met Sway</a></li>
       <li><a href="https://debranding-sgr27.smartschool.be/Documents/Wopi/Index/docID/143459/mode/view/courseID/1203/ssID/4277" target="_blank">Extra Sway</a></li>
-    </ul>
-  </div>
-  <div class="content" id="UITB">
-    <h1>Mogelijke uitbreidingen tijdens de les Toegepaste Informatica</h1>
-    <ul>
-      <li>Typing (2e graad, zie klaspagina)</li>
-      <li><a href="https://informaticalessen.be/programmeren/een-website-maken-zonder-programmeren/" target="_blank">
-        Bouw je eigen website met online tools
-      </a> (De opdracht is via deze <a href="https://debranding-sgr27.smartschool.be/Documents/Wopi/Index/docID/144371/courseID/1203/mode/view/ssID/4277" target="_blank">
-        link</a>)</li>
-      <li><a href="https://informaticalessen.be/programmeren/" target="_blank">Programmeren met scratch</a>: Laat de leerlingen de lessen 
-      op de site doorlopen. Daarna kun je ze nog extra oefeningen bezorgen, deze vind je 
-      <a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/126945/ssID/4277" target="_blank">hier.</a></li>
-      <li>
-        <a href="https://www.freecodecamp.org/" target="_blank">Freecodecamp</a>: Maak een gratis account en leer stap voor stap coderen (Engels).
-      </li>
-      <li>Schuim het internet af. Een extra Word, Excel of Powerpoint oefening is vlug gevonden ;)</li>
-
     </ul>
   </div>
 
@@ -239,17 +222,36 @@
       Vergeet niet te starten met het instellen van de OneDrive (zie hoofdpagina).
     </p>
 
-    <h3>Trimester 1</h3>
     <h4>Microsoft Excel</h4>
     <ul>
-      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/126921/ssID/4277" target="_blank">Herhaling Excel Basis</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/126921/ssID/4277" target="_blank">Herhaling Excel</a></li>
       <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/134219/ssID/4277" target="_blank">Geavanceerde functies</a></li>
       <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/134225/ssID/4277" target="_blank">Grafieken</a></li>
-      <li><a href="https://informaticalessen.be/spreadsheet-rekenblad/sorteren-en-filteren-van-gegevens/" target="_blank">Sorteren en filteren van gegevens</a></li>
-      <li><a href="https://informaticalessen.be/spreadsheet-rekenblad/draaitabellen/" target="_blank">Draaitabellen</a></li>
-      <li><a href="https://informaticalessen.be/spreadsheet-rekenblad/voorwaardelijke-opmaak/" target="_blank">Voorwaardelijke opmaak</a></li>
-      <li><a href="https://informaticalessen.be/spreadsheet-rekenblad/herhalingsopdracht-2-rekenblad/" target="_blank">Herhalingsopdracht</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Index/Index/courseID/1203/parentID/143469/ssID/4277" target="_blank">Draaitabellen</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Index/Index/courseID/1203/parentID/143479/ssID/4277" target="_blank">Gegevensvalidatie</a></li>
+      <li><a href="#" target="_blank">Herhalingsoefening</a></li>
     </ul>
+    <hr/>
+
+    <h4>Microsoft Word</h4>
+    <ul>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/152741/ssID/4277" target="_blank">Objecten</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/152747/ssID/4277" target="_blank">Secties</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/152751/ssID/4277" target="_blank">Voetnoten en eindnoten</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/152755/ssID/4277" target="_blank">Werken met tabs</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/152759/ssID/4277" target="_blank">Voorblad en inhoudsopgave</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/152763/ssID/4277" target="_blank">Afwijkende kop- en voettekst</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/152767/ssID/4277" target="_blank">Bronvermelding</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/152771/ssID/4277" target="_blank">Herhalingsoefening</a></li>
+    </ul>
+    <hr/>
+    <h4>Microsoft PowerPoint</h4>
+    <ul>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Wopi/Index/docID/152807/mode/view/courseID/1203/ssID/4277" target="_blank">Sjablonen in PowerPoint</a></li>
+      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Wopi/Index/docID/152805/mode/view/courseID/1203/ssID/4277" target="_blank">Animaties in PowerPoint</a></li>
+      <li>Opdrachten PowerPoint in samenspraak met de collega's PAV</li>
+    </ul>
+
   </div>
 
   <div class="content" id="6OS">
@@ -259,13 +261,41 @@
     </p>
 
     <h3>Trimester 1</h3>
-    <h4>Microsoft Excel</h4>
+    <h4>Herhalingen</h4>
     <ul>
-      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/126921/ssID/4277" target="_blank">Herhaling Excel Basis</a></li>
-      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/134219/ssID/4277" target="_blank">Geavanceerde functies</a></li>
-      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/134225/ssID/4277" target="_blank">Grafieken</a></li>
-      <li><a href="https://debranding-sgr27.smartschool.be/Documents/Index/Index/courseID/1203/parentID/143469/ssID/4277" target="_blank">Draaitabellen</a></li>
+      <li>Word</li>
+      <li>Excel</li>
+      <li>Presenteren</li>
     </ul>
+    <h4>Hoe bouw je een website?</h4>
+    <ul>
+      <li>Webshop via online tools</li>
+      <li>Basis html</li>
+    </ul>
+  </div>
+
+  <div class="content" id="UITB">
+    <h1>Mogelijke uitbreidingen tijdens de les Toegepaste Informatica</h1>
+    <ul>
+      <li>Typing (2e graad, zie klaspagina)</li>
+      
+      <li><a href="https://informaticalessen.be/programmeren/" target="_blank">Programmeren met scratch</a>: Laat de leerlingen de lessen 
+      op de site doorlopen. Daarna kun je ze nog extra oefeningen bezorgen, deze vind je 
+      <a href="https://debranding-sgr27.smartschool.be/Documents/Admin/Index/courseID/1203/parentID/126945/ssID/4277" target="_blank">hier.</a></li>
+      <li>
+        <a href="https://www.freecodecamp.org/" target="_blank">Freecodecamp</a>: Maak een gratis account en leer stap voor stap coderen (Engels).
+      </li>
+      <li><a href="https://informaticalessen.be/programmeren/een-website-maken-zonder-programmeren/" target="_blank">
+        Bouw je eigen website met online tools
+      </a> (De opdracht is via deze <a href="https://debranding-sgr27.smartschool.be/Documents/Wopi/Index/docID/144371/courseID/1203/mode/view/ssID/4277" target="_blank">
+        link</a>) (LET OP: in 6OS zit dit in de normale lesplanning)</li>
+      <li>Schuim het internet af. Een extra Word, Excel of Powerpoint oefening is vlug gevonden ;)</li>
+
+    </ul>
+  </div>
+  
+  <div class="content" id="eval">
+    <h1>Evaluatie</h1>
   </div>
 </body>
 </html>
